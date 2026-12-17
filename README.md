@@ -2,10 +2,10 @@
 
 # 반응형 포트폴리오 웹사이트
 
-외부 라이브러리 없이 순수 HTML, CSS, JavaScript만으로 구현한 반응형 포트폴리오 웹사이트입니다.
+외부 라이브러리 없이 순수 HTML, CSS, JavaScript만으로 구현한 반응형 포트폴리오 웹사이트
 
 ## 배포 URL
-- Live Demo: https://{nan041768-ui}.github.io/{codyssey_mission1}/
+- Live Demo: https://nan041768-ui.github.io/codyssey_mission1/
 
 ## 사용 기술
 - HTML5 (시맨틱 마크업, 웹 접근성)
