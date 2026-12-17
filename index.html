@@ -1,0 +1,174 @@
+<!--인라인 스타일, 인라인 이벤트 사용 X-->
+<!--시맨틱태그 & <label for>-id 매칭-->
+
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <title>MinYH | 프론트엔드 개발자 포트폴리오</title>
+   <link rel="preconnect" href="https://fonts.googleapis.com" />
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" />
+   <link rel="stylesheet" href="css/style.css" />
+   <script src="js/main.js" defer></script>
+</head>
+
+<body>
+   <!-- 헤더 & 네비게이션 -->
+   <header class="header" id="header">
+      <nav class="nav container" aria-label="메인 네비게이션">
+         <a href="#hero" class="nav-logo">Dev.Portfolio</a>
+
+         <ul class="nav-menu" id="nav-menu">
+            <li><a href="#hero" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+         </ul>
+
+         <div class="nav-actions">
+            <button type="button" class="icon-btn theme-toggle" id="theme-toggle" aria-label="다크 모드 전환">
+               🌙
+            </button>
+            <button type="button" class="icon-btn hamburger-btn" id="hamburger-btn" aria-label="메뉴 열기"
+               aria-expanded="false" aria-controls="nav-menu">
+               <span class="hamburger-bar"></span>
+               <span class="hamburger-bar"></span>
+               <span class="hamburger-bar"></span>
+            </button>
+         </div>
+      </nav>
+   </header>
+
+   <!-- 메인 콘텐츠 -->
+   <main>
+      <!-- 1. Hero 섹션 -->
+      <section class="hero section" id="hero">
+         <div class="container hero-content">
+            <p class="hero-greeting">안녕하세요!</p>
+            <h1 class="hero-title">
+               <span id="typing-text" aria-live="polite"></span><span class="cursor" aria-hidden="true">|</span>
+            </h1>
+            <p class="hero-subtitle">
+               탄탄한 웹 기초와 사용자 중심 인터랙션을 만드는 개발자입니다.
+            </p>
+            <div class="hero-cta">
+               <a href="#projects" class="btn btn-primary">프로젝트 보기</a>
+               <a href="#contact" class="btn btn-outline">contact</a>
+            </div>
+         </div>
+      </section>
+
+      <!-- 2. About 섹션 -->
+      <section class="about section fade-in" id="about">
+         <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+               <div class="about-image-wrap">
+                  <img src="images/profile.jpg" alt="프론트엔드 개발자 홍길동의 프로필 사진" class="profile-img" />
+               </div>
+               <div class="about-text">
+                  <h3>문제 해결을 즐기는 웹 개발자</h3>
+                  <p>
+                     HTML, CSS, JavaScript의 동작 원리를 깊이 이해하고, 프레임워크에 의존하기 전에
+                     브라우저의 렌더링과 상태 흐름을 직접 설계하는 것을 중요하게 생각합니다.
+                  </p>
+                  <p>
+                     사용자 이벤트가 상태 변화와 화면 업데이트로 이어지는 구조를 깔끔하게 설계하며,
+                     네트워크 로딩·에러·빈 상태까지 놓치지 않는 UI를 지향합니다.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </section>
+
+      <!-- 3. Skills 섹션 -->
+      <section class="skills section fade-in" id="skills">
+         <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+               <article class="skill-card">
+                  <h3>HTML5</h3>
+                  <p>시맨틱 마크업, 웹 접근성(ARIA, label 매칭), SEO 구조 설계</p>
+               </article>
+               <article class="skill-card">
+                  <h3>CSS3</h3>
+                  <p>Flexbox, CSS Grid, 모바일 퍼스트 반응형, CSS 변수 테마 시스템</p>
+               </article>
+               <article class="skill-card">
+                  <h3>JavaScript (ES6+)</h3>
+                  <p>DOM 조작, 이벤트 위임, 비동기 처리(fetch/async-await), 상태 기반 렌더링</p>
+               </article>
+               <article class="skill-card">
+                  <h3>Git &amp; Deployment</h3>
+                  <p>Git 버전 관리, GitHub 협업 워크플로우, GitHub Pages 정적 배포</p>
+               </article>
+            </div>
+         </div>
+      </section>
+
+      <!-- 4. Projects 섹션 (GitHub API 연동) -->
+      <section class="projects section fade-in" id="projects">
+         <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <p class="section-desc">GitHub API에서 실시간으로 불러온 저장소 목록입니다.</p>
+
+            <!-- 보너스: 언어별 필터 버튼 컨테이너 -->
+            <div class="filter-bar" id="project-filters" role="group" aria-label="언어별 프로젝트 필터"></div>
+
+            <!-- 상태별 UI (로딩 / 성공 / 에러 / 빈 상태) 렌더링 영역 -->
+            <div id="projects-container" class="projects-container" aria-live="polite"></div>
+         </div>
+      </section>
+
+      <!-- 5. Contact 섹션 -->
+      <section class="contact section fade-in" id="contact">
+         <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <form class="contact-form" id="contact-form" novalidate>
+               <div class="form-group">
+                  <label for="name">MinYH</label>
+                  <input type="text" id="name" name="name" placeholder="이름을 입력하세요" required />
+                  <span class="error-message" id="name-error" role="alert"></span>
+               </div>
+
+               <div class="form-group">
+                  <label for="email">nan041768@gmail.com</label>
+                  <input type="email" id="email" name="email" placeholder="example@email.com" required />
+                  <span class="error-message" id="email-error" role="alert"></span>
+               </div>
+
+               <div class="form-group">
+                  <label for="message">메시지</label>
+                  <textarea id="message" name="message" rows="5" placeholder="문의 내용을 입력하세요" required></textarea>
+                  <span class="error-message" id="message-error" role="alert"></span>
+               </div>
+
+               <button type="submit" class="btn btn-primary btn-full">메시지 보내기</button>
+               <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+         </div>
+      </section>
+   </main>
+
+   <!-- 6. Footer 섹션 -->
+   <footer class="footer">
+      <div class="container footer-content">
+         <p>&copy; 2026 홍길동. All rights reserved.</p>
+         <div class="social-links">
+            <a href="https://github.com/octocat" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+         </div>
+      </div>
+   </footer>
+
+   <!-- 스크롤 탑 버튼 -->
+   <button type="button" class="scroll-top-btn" id="scroll-top-btn" aria-label="페이지 맨 위로 이동">
+      ↑
+   </button>
+</body>
+
+</html>
