@@ -24,9 +24,12 @@ _외부 라이브러리 없이 순수 HTML, CSS, JavaScript 만으로 구현한 
 ## 스크린샷
 | 데스크톱 | 모바일 | 다크 모드 |
 | :---: | :---: | :---: |
-| ![데스크톱](images/screenshot-desktop.png) | 
+| <img src="images/screenshot-desktop.png" width="400" alt="데스크탑 모드" /> | 
 ![모바일](images/screenshot-mobile.png) | ![다크모드](images/screenshot-dark.png) |
 
+
+
+<img src="images/screenshot-desktop.png" width="400" alt="설명" />
 
 | 학습 목표  |	핵심 포인트 |
 | 시맨틱 태그  |	  div 남용 대신 <header>, <nav>, <main>, <section>, <article>, <footer>로 문서 구조와 스크린 리더 접근성·SEO를 확보함 |
