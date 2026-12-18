@@ -27,8 +27,8 @@ _외부 라이브러리 없이 순수 HTML, CSS, JavaScript 만으로 구현한 
 | <img src="images/screenshot-desktop.png" width="400" alt="데스크탑 모드" /> | <img src="images/screenshot-mobile.png" width="200" alt="모바일 모드" /> | <img src="images/screenshot-dark.png" width="400" alt="다크 모드" /> |
 
 | 학습 목표  |	핵심 포인트 |
-| :---: | :---: | :---: |
-| 시맨틱 태그  | div 보다 태그로 문서 구조 & 스크린 리더 접근성·SEO 확보 |
+| :---: | :---: |
+| 시맨틱 태그 | div 보다 태그로 문서 구조 & 스크린 리더 접근성·SEO 확보 |
 | Flexbox vs Grid	| 1차원 가로 정렬(네비게이션, 버튼 그룹)은 Flexbox, 2차원 카드 배치(auto-fit, minmax)는 Grid 선택 |
 | DOM & 이벤트	| querySelector로 참조를 잡고 addEventListener로 HTML과 동작을 분리, 동적 버튼(필터·재시도)은 이벤트 위임으로 처리 |
 | ES6+ & 배열 메서드	| 구조분해 할당({ name, stargazers_count }), 화살표 함수, 템플릿 리터럴 & map(카드 변환)·filter(언어 필터링)·forEach(이벤트 바인딩) 활용 |
