@@ -24,7 +24,8 @@ _외부 라이브러리 없이 순수 HTML, CSS, JavaScript 만으로 구현한 
 ## 스크린샷
 | 데스크톱 | 모바일 | 다크 모드 |
 | :---: | :---: | :---: |
-| ![데스크톱](images/screenshot-desktop.png) | ![모바일](images/screenshot-mobile.png) | ![다크모드](images/screenshot-dark.png) |
+| ![데스크톱](images/screenshot-desktop.png) | 
+![모바일](images/screenshot-mobile.png) | ![다크모드](images/screenshot-dark.png) |
 
 
 | 학습 목표  |	핵심 포인트 |
