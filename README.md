@@ -13,7 +13,7 @@ _외부 라이브러리 없이 순수 HTML, CSS, JavaScript 만으로 구현한 
 - CSS3 (CSS 변수, Flexbox, Grid, 모바일 퍼스트 반응형)
 - JavaScript ES6+ (DOM 조작, Fetch API, async/await, IntersectionObserver, localStorage)
 
-## 주요 기능 및 인터랙션 기준값
+## 주요 기능 & 인터랙션 기준값
 - **네비게이션 배경 전환**: `window.scrollY` 60px 이상
 - **스크롤 탑 버튼 노출**: `window.scrollY` 300px 이상
 - **스크롤 등장 애니메이션**: `IntersectionObserver` `threshold: 0.2`
@@ -27,7 +27,7 @@ _외부 라이브러리 없이 순수 HTML, CSS, JavaScript 만으로 구현한 
 | ![데스크톱](images/screenshot-desktop.png) | ![모바일](images/screenshot-mobile.png) | ![다크모드](images/screenshot-dark.png) |
 
 
-| 학습 목표  |	이 코드에서 설명할 핵심 포인트 |
+| 학습 목표  |	핵심 포인트 |
 | 시맨틱 태그  |	  div 남용 대신 <header>, <nav>, <main>, <section>, <article>, <footer>로 문서 구조와 스크린 리더 접근성·SEO를 확보함 |
 | Flexbox vs Grid	| 1차원 가로 정렬(네비게이션, 버튼 그룹)은 Flexbox, 2차원 카드 배치(auto-fit, minmax)는 Grid를 선택함 |
 | DOM & 이벤트	| querySelector로 참조를 잡고 addEventListener로 HTML과 동작을 분리했으며, 동적 버튼(필터·재시도)은 이벤트 위임으로 처리함 |

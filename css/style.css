@@ -18,9 +18,9 @@
    --shadow: 0 6px 18px rgba(31, 35, 40, 0.08);
    --shadow-hover: 0 12px 26px rgba(31, 35, 40, 0.14);
 
-   --dot-red: #ff5f56;
-   --dot-yellow: #ffbd2e;
-   --dot-green: #27c93f;
+   --dot-red: #f98984;
+   --dot-yellow: #fdcc62;
+   --dot-green: #78ce85;
 
    --font-sans: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
@@ -41,15 +41,15 @@
    --surface-bar: #21262d;
    --text-primary: #e6edf3;
    --text-secondary: #8b949e;
-   --accent: #3fb950;
-   --accent-hover: #2ea043;
-   --accent-secondary: #58a6ff;
+   --accent: #4bb4b8;
+   --accent-hover: #4cd3d3;
+   --accent-secondary: #67fef9;
    --border: #30363d;
    --grid-dot: rgba(230, 237, 243, 0.07);
-   --error: #f85149;
-   --success: #3fb950;
+   --error: #fc5d54;
+   --success: #64e6e1;
    --shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
-   --shadow-hover: 0 12px 32px rgba(63, 185, 80, 0.14);
+   --shadow-hover: 0 12px 32px rgba(60, 136, 177, 0.14);
 }
 
 /* =========================================

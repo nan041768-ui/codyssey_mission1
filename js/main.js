@@ -155,9 +155,9 @@ fadeSections.forEach((section) => sectionObserver.observe(section));
 // =========================================
 const initTypingEffect = () => {
    const phrases = [
-      '안녕하세요, 홍길동입니다.',
+      '안녕하세요,민윤희입니다.',
       'Frontend Developer.',
-      'Event -> State -> Render.',
+      'Hello, this is Min Yoon-hee.',
    ];
    let phraseIdx = 0;
    let charIdx = 0;
@@ -203,13 +203,13 @@ const renderLanguageFilters = () => {
       .map(
          (lang) => `
       <button
-        type="button"
-        class="filter-btn ${state.selectedLanguage === lang ? 'active' : ''}"
-        data-language="${escapeHtml(lang)}"
+         type="button"
+         class="filter-btn ${state.selectedLanguage === lang ? 'active' : ''}"
+         data-language="${escapeHtml(lang)}"
       >
-        ${escapeHtml(lang)}
+         ${escapeHtml(lang)}
       </button>
-    `
+      `
       )
       .join('');
 };
@@ -220,20 +220,20 @@ const renderProjects = () => {
    if (projectsStatus === 'loading') {
       projectsContainer.innerHTML = `
       <div class="state-box">
-        <div class="spinner" aria-hidden="true"></div>
-        <p><span class="state-tag-info">[FETCH]</span> GitHub 저장소 목록을 불러오는 중...</p>
+         <div class="spinner" aria-hidden="true"></div>
+         <p><span class="state-tag-info">[FETCH]</span> GitHub 저장소 목록을 불러오는 중...</p>
       </div>
-    `;
+      `;
       return;
    }
 
    if (projectsStatus === 'error') {
       projectsContainer.innerHTML = `
       <div class="state-box">
-        <p><span class="state-tag-err">[ERR]</span> ${escapeHtml(projectsError)}</p>
-        <button type="button" class="btn btn-primary" id="retry-btn">$ retry --fetch</button>
+         <p><span class="state-tag-err">[ERR]</span> ${escapeHtml(projectsError)}</p>
+         <button type="button" class="btn btn-primary" id="retry-btn">$ retry --fetch</button>
       </div>
-    `;
+      `;
       return;
    }
 
@@ -245,9 +245,9 @@ const renderProjects = () => {
    if (projectsStatus === 'empty' || filteredRepos.length === 0) {
       projectsContainer.innerHTML = `
       <div class="state-box">
-        <p><span class="state-tag-info">[INFO]</span> 표시할 프로젝트가 없습니다.</p>
+         <p><span class="state-tag-info">[INFO]</span> 표시할 프로젝트가 없습니다.</p>
       </div>
-    `;
+      `;
       return;
    }
 
