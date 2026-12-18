@@ -1,8 +1,9 @@
 # codyssey_mission1
+### 반응형 포트폴리오 웹사이트
 
-# 반응형 포트폴리오 웹사이트
+> 시맨틱 마크업, 모바일 퍼스트 반응형, Event → State → Render 패턴, GitHub API 4가지 상태 및 403 에러 처리, 폼 실시간 검증)과 보너스 기능(언어 필터링, 타이핑 효과, 시스템 다크모드 감지)까지 반영
 
-외부 라이브러리 없이 순수 HTML, CSS, JavaScript만으로 구현한 반응형 포트폴리오 웹사이트
+_외부 라이브러리 없이 순수 HTML, CSS, JavaScript 만으로 구현한 반응형 포트폴리오 웹사이트_
 
 ## 배포 URL
 - Live Demo: https://nan041768-ui.github.io/codyssey_mission1/
