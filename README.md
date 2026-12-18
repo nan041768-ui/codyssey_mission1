@@ -24,17 +24,16 @@ _외부 라이브러리 없이 순수 HTML, CSS, JavaScript 만으로 구현한 
 ## 스크린샷
 | 데스크톱 | 모바일 | 다크 모드 |
 | :---: | :---: | :---: |
-| <img src="images/screenshot-desktop.png" width="400" alt="데스크탑 모드" /> | 
-![모바일](images/screenshot-mobile.png) | ![다크모드](images/screenshot-dark.png) |
+| <img src="images/screenshot-desktop.png" width="400" alt="데스크탑 모드" /> | <img src="images/screenshot-mobile.png" width="400" alt="모바일 모드" /> | <img src="images/screenshot-dark.png" width="400" alt="다크 모드" /> |
 
 
 
 <img src="images/screenshot-desktop.png" width="400" alt="설명" />
 
 | 학습 목표  |	핵심 포인트 |
-| 시맨틱 태그  |	  div 남용 대신 <header>, <nav>, <main>, <section>, <article>, <footer>로 문서 구조와 스크린 리더 접근성·SEO를 확보함 |
-| Flexbox vs Grid	| 1차원 가로 정렬(네비게이션, 버튼 그룹)은 Flexbox, 2차원 카드 배치(auto-fit, minmax)는 Grid를 선택함 |
-| DOM & 이벤트	| querySelector로 참조를 잡고 addEventListener로 HTML과 동작을 분리했으며, 동적 버튼(필터·재시도)은 이벤트 위임으로 처리함 |
-| ES6+ & 배열 메서드	| 구조분해 할당({ name, stargazers_count }), 화살표 함수, 템플릿 리터럴과 map(카드 변환)·filter(언어 필터링)·forEach(이벤트 바인딩)를 활용함 |
-| 비동기 & 상태 UI |	async/await + try/catch로 요청하고 loading / success / error(403 포함) / empty 4가지 상태를 분기해 UI를 렌더링함 |
-| 이벤트 → 상태 → 렌더링 |	DOM을 제각각 수정하지 않고 state 객체를 먼저 바꾼 뒤 render*() 함수가 현재 상태에 맞게 화면을 다시 그리는 단방향 흐름(React의 원형)을 구현함 |
+| 시맨틱 태그  | div 보다 태그로 문서 구조 & 스크린 리더 접근성·SEO 확보 |
+| Flexbox vs Grid	| 1차원 가로 정렬(네비게이션, 버튼 그룹)은 Flexbox, 2차원 카드 배치(auto-fit, minmax)는 Grid 선택 |
+| DOM & 이벤트	| querySelector로 참조를 잡고 addEventListener로 HTML과 동작을 분리, 동적 버튼(필터·재시도)은 이벤트 위임으로 처리 |
+| ES6+ & 배열 메서드	| 구조분해 할당({ name, stargazers_count }), 화살표 함수, 템플릿 리터럴 & map(카드 변환)·filter(언어 필터링)·forEach(이벤트 바인딩) 활용 |
+| 비동기 & 상태 UI |	async/await + try/catch로 요청, loading / success / error(403 포함) / empty 4가지 상태 분기해서 UI 렌더링 |
+| 이벤트 → 상태 → 렌더링 |	DOM 각각 수정X, state 객체 먼저 변경 후 render*()함수가 현재 상태에 맞게 화면 다시 그리는 단방향 흐름(React의 원형) 구현 |
